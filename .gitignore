@@ -1,0 +1,66 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Fusion 360 Autosave and Temporary Files
+*.f3d.lock
+*~$*.f3d
+*.bak
+*.old
+*.tmp
+
+# Affinity Files
+*.af~
+*.af.bak
+*.afphoto~
+*.afphoto.bak
+*.afdesign~
+*.afdesign.bak
+
+# CAD Software Temporary Files
+*.swp
+*.swo
+*~
+
+# Archives (uncomment if you don't want to track compressed files)
+# *.zip
+# *.rar
+# *.7z
+# *.tar.gz
+
+# Build/Export Directories (uncomment if you generate files locally)
+# /export/
+# /output/
+# /build/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Log Files
+*.log
+
+# Documentation Build Files
+/docs/_build/
+/docs/.doctrees/
+
+# Python (if using any automation scripts)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+
+# Node modules (if using any web-based viewers or tools)
+node_modules/
